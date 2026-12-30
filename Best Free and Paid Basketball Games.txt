@@ -1,0 +1,917 @@
+<!--SEO Hidden Post Thumbnail (16:9)-->
+<div class="separator" style="display: none;">
+  <img alt="Best Free and Paid Basketball Games " height="756" src="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjbXUJHyBRLAcTwjpLkV7MlsAD6BEok6pJF6y8io4yqWfeiaFzYMyXJGiDRi4Y54ii5Si-MZA2leKgfkxXx0ObAA7CkDx0T4I6tqFHzovM4-sRmc0aNahSprnlFI8-RPtosjydY6_AicjLQyzIZqSWACZdZJ6sElzrkWKTkC0tBfwhr8a3pU6ZKhwuktRDe/s1600/image.png" title="Best Free and Paid Basketball Games" width="1344" />
+</div>
+<div dir="ltr" id="iv-app-root">
+<!--INHAD BASKETBALL 3D — Single Self-Contained Blogger Embed (by INHAD GAMES)-->
+<div id="inhad-bb-root" tabindex="0">
+  <style>
+    #inhad-bb-root {
+      position: relative;
+      width: 100%;
+      max-width: 1120px;
+      margin: 16px auto;
+      aspect-ratio: 16 / 9;
+      min-height: 440px;
+      background: #0b0e18;
+      color: #ffffff;
+      border-radius: 12px;
+      overflow: hidden;
+      font-family: "Barlow Condensed", "Arial Narrow", system-ui, -apple-system, sans-serif;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+      user-select: none;
+      -webkit-user-select: none;
+      touch-action: pan-y;
+      outline: none;
+      box-sizing: border-box;
+    }
+    #inhad-bb-root *, #inhad-bb-root *::before, #inhad-bb-root *::after {
+      box-sizing: border-box;
+    }
+    #inhad-bb-canvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+    }
+    #inhad-bb-hud {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      z-index: 5;
+    }
+    #inhad-bb-scorebar {
+      position: absolute;
+      top: 12px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      align-items: center;
+      background: rgba(9, 13, 24, 0.9);
+      border: 1px solid rgba(255,255,255,0.14);
+      border-radius: 8px;
+      overflow: hidden;
+      font-variant-numeric: tabular-nums;
+      pointer-events: auto;
+    }
+    .ibb-team {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      font-size: 16px;
+      font-weight: 800;
+      letter-spacing: 0.04em;
+    }
+    .ibb-team.green { background: #0f6a3c; color: #fff; }
+    .ibb-team.white { background: #f1f5f9; color: #0f172a; }
+    .ibb-score { font-size: 24px; line-height: 1; min-width: 28px; text-align: center; }
+    .ibb-clock {
+      padding: 4px 12px;
+      text-align: center;
+      min-width: 82px;
+      border-left: 1px solid rgba(255,255,255,0.12);
+      border-right: 1px solid rgba(255,255,255,0.12);
+    }
+    .ibb-clock-main { font-size: 20px; font-weight: 800; line-height: 1; color: #fff; }
+    .ibb-clock-sub { font-size: 11px; color: #fb923c; font-weight: 700; letter-spacing: 0.06em; }
+    #inhad-bb-tools {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      display: flex;
+      gap: 6px;
+      pointer-events: auto;
+    }
+    .ibb-btn {
+      background: rgba(9, 13, 24, 0.88);
+      color: #f8fafc;
+      border: 1px solid rgba(255,255,255,0.18);
+      border-radius: 6px;
+      padding: 6px 10px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      letter-spacing: 0.04em;
+    }
+    .ibb-btn:hover { background: #1e293b; }
+    #inhad-bb-player {
+      position: absolute;
+      bottom: 12px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(9, 13, 24, 0.85);
+      border: 1px solid rgba(255,255,255,0.14);
+      padding: 5px 14px;
+      border-radius: 6px;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      white-space: nowrap;
+    }
+    #inhad-bb-banner {
+      position: absolute;
+      top: 74px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(15, 23, 42, 0.92);
+      border: 1px solid rgba(251,146,60,0.65);
+      color: #fff;
+      padding: 6px 18px;
+      border-radius: 6px;
+      font-size: 20px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      display: none;
+      text-align: center;
+    }
+    #inhad-bb-meter {
+      position: absolute;
+      width: 14px;
+      height: 76px;
+      border-radius: 7px;
+      background: rgba(15,23,42,0.88);
+      border: 2px solid #fff;
+      overflow: hidden;
+      display: none;
+      transform: translate(-50%, -100%);
+    }
+    #inhad-bb-meter-sweet {
+      position: absolute;
+      left: 0; right: 0;
+      background: rgba(34, 197, 94, 0.85);
+    }
+    #inhad-bb-meter-fill {
+      position: absolute;
+      left: 0; right: 0; bottom: 0;
+      background: #fb923c;
+    }
+    #inhad-bb-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 10;
+      background: linear-gradient(180deg, rgba(11,14,24,0.52), rgba(11,14,24,0.86));
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+    }
+    #inhad-bb-overlay h2 {
+      margin: 0 0 6px;
+      font-size: clamp(32px, 6vw, 56px);
+      font-weight: 800;
+      letter-spacing: 0.04em;
+      line-height: 1;
+      color: #ffffff;
+    }
+    #inhad-bb-overlay p {
+      margin: 0 0 18px;
+      font-family: system-ui, -apple-system, sans-serif;
+      font-size: 14px;
+      color: #cbd5e1;
+      max-width: 460px;
+    }
+    .ibb-row { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+    .ibb-primary {
+      background: #ea580c;
+      color: #fff;
+      border: none;
+      padding: 12px 26px;
+      border-radius: 8px;
+      font-size: 18px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      cursor: pointer;
+    }
+    .ibb-primary:hover { background: #c2410c; }
+    .ibb-secondary {
+      background: rgba(15, 23, 42, 0.9);
+      color: #fff;
+      border: 1px solid rgba(255,255,255,0.28);
+      padding: 12px 20px;
+      border-radius: 8px;
+      font-size: 16px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    #inhad-bb-touch {
+      position: absolute;
+      inset: 0;
+      z-index: 6;
+      pointer-events: none;
+      display: none;
+    }
+    #inhad-bb-joy {
+      position: absolute;
+      bottom: 18px;
+      left: 18px;
+      width: 112px;
+      height: 112px;
+      border-radius: 50%;
+      background: rgba(15,23,42,0.52);
+      border: 2px solid rgba(255,255,255,0.28);
+      pointer-events: auto;
+    }
+    #inhad-bb-knob {
+      position: absolute;
+      left: 50%; top: 50%;
+      width: 44px; height: 44px;
+      margin: -22px 0 0 -22px;
+      border-radius: 50%;
+      background: rgba(255,255,255,0.85);
+    }
+    #inhad-bb-actions {
+      position: absolute;
+      bottom: 16px;
+      right: 16px;
+      display: grid;
+      grid-template-columns: repeat(3, 56px);
+      gap: 8px;
+      pointer-events: auto;
+    }
+    .ibb-act {
+      height: 46px;
+      border-radius: 8px;
+      border: 1px solid rgba(255,255,255,0.3);
+      background: rgba(15,23,42,0.78);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+    .ibb-act.shoot { background: rgba(234,88,12,0.9); }
+    .ibb-act.pass { background: rgba(14,165,233,0.9); }
+    #inhad-bb-root.live { touch-action: none; }
+    #inhad-bb-tools { z-index: 11; }
+    #inhad-bb-hud { z-index: auto; }
+    #inhad-bb-scorebar, #inhad-bb-player, #inhad-bb-banner, #inhad-bb-meter { z-index: 5; }
+    #inhad-bb-banner { white-space: nowrap; }
+    #inhad-bb-root.narrow #inhad-bb-tools { top: 62px; right: 0; left: 0; justify-content: center; }
+    #inhad-bb-root.narrow #inhad-bb-banner { top: 100px; font-size: 16px; }
+    #inhad-bb-root.narrow #inhad-bb-player, #inhad-bb-root.touch #inhad-bb-player { display: none; }
+    #inhad-bb-root.touch.live #inhad-bb-touch { display: block; }
+    #inhad-bb-joy, #inhad-bb-actions { touch-action: none; -webkit-touch-callout: none; }
+    #inhad-bb-root.narrow #inhad-bb-actions { grid-template-columns: repeat(3, 50px); gap: 6px; right: 8px; }
+    #inhad-bb-root.narrow #inhad-bb-joy { left: 8px; }
+    #inhad-bb-root.pseudo-fs { position: fixed; inset: 0; z-index: 2147483647; margin: 0; max-width: none; width: 100%; height: 100vh; height: 100dvh; aspect-ratio: auto; border-radius: 0; }
+    @media (max-width: 900px), (pointer: coarse) {
+      #inhad-bb-root { aspect-ratio: auto; height: 80vh; height: 80svh; min-height: 340px; }
+      #inhad-bb-root.pseudo-fs { height: 100dvh; }
+    }
+    #inhad-bb-tools { flex-wrap: wrap; }
+    #inhad-bb-overlay { overflow: auto; }
+    #inhad-bb-root.narrow #inhad-bb-overlay { padding-top: 96px; }
+  </style>
+
+  <div id="inhad-bb-canvas"></div>
+
+  <div id="inhad-bb-hud">
+    <div id="inhad-bb-scorebar">
+      <div class="ibb-team green"><span><div class="separator" style="clear: both; text-align: center;"><br /></div>GRN</span><span class="ibb-score" id="ibb-sc-g">0</span></div>
+      <div class="ibb-clock">
+        <div class="ibb-clock-main" id="ibb-time">2:30</div>
+        <div class="ibb-clock-sub" id="ibb-shot">SHOT 24</div>
+      </div>
+      <div class="ibb-team white"><span class="ibb-score" id="ibb-sc-w">0</span><span>WHT</span></div>
+    </div>
+    <div id="inhad-bb-tools">
+      <button class="ibb-btn" id="ibb-pause" type="button">Pause</button>
+      <button class="ibb-btn" id="ibb-restart" type="button">Restart</button>
+      <button class="ibb-btn" id="ibb-sound" type="button">Sound On</button>
+      <button class="ibb-btn" id="ibb-zoom-out" type="button">-</button>
+      <button class="ibb-btn" id="ibb-zoom-in" type="button">+</button>
+      <button class="ibb-btn" id="ibb-fs" type="button">Full</button>
+    </div>
+    <div id="inhad-bb-banner"></div>
+    <div id="inhad-bb-meter">
+      <div id="inhad-bb-meter-sweet"></div>
+      <div id="inhad-bb-meter-fill"></div>
+    </div>
+    <div id="inhad-bb-player">WASD/Arrows: Move · Space: Shoot/Dunk · X: Pass · C: Sprint · V: Switch · E: Steal/Block · Shift: Crossover</div>
+  </div>
+
+  <div id="inhad-bb-touch">
+    <div id="inhad-bb-joy"><div id="inhad-bb-knob"></div></div>
+    <div id="inhad-bb-actions">
+      <button class="ibb-act" id="ibb-t-sw" type="button">SW</button>
+      <button class="ibb-act" id="ibb-t-def" type="button">DEF</button>
+      <button class="ibb-act" id="ibb-t-sp" type="button">RUN</button>
+      <button class="ibb-act" id="ibb-t-cross" type="button">CROSS</button>
+      <button class="ibb-act pass" id="ibb-t-pass" type="button">PASS</button>
+      <button class="ibb-act shoot" id="ibb-t-shoot" style="grid-column: span 3;" type="button">SHOOT</button>
+    </div>
+  </div>
+
+  <div id="inhad-bb-overlay">
+    <h2>INHAD BASKETBALL 3D</h2>
+    <p id="ibb-sub">Loading 3D arena by INHAD GAMES...</p>
+    <div class="ibb-row" id="ibb-btns" style="display: none;">
+      <button class="ibb-primary" id="ibb-resume" style="display: none;" type="button">Resume</button>
+      <button class="ibb-primary" id="ibb-start-quick" type="button">Quick Match (5v5)</button>
+      <button class="ibb-secondary" id="ibb-start-practice" type="button">Practice Mode</button>
+    </div>
+  </div>
+
+  <script type="module">
+  (async function () {
+    const root = document.getElementById('inhad-bb-root');
+    const mount = document.getElementById('inhad-bb-canvas');
+    const overlay = document.getElementById('inhad-bb-overlay');
+    const sub = document.getElementById('ibb-sub');
+    const btns = document.getElementById('ibb-btns');
+    const bannerEl = document.getElementById('inhad-bb-banner');
+    const meterEl = document.getElementById('inhad-bb-meter');
+    const meterSweet = document.getElementById('inhad-bb-meter-sweet');
+    const meterFill = document.getElementById('inhad-bb-meter-fill');
+    const scG = document.getElementById('ibb-sc-g');
+    const scW = document.getElementById('ibb-sc-w');
+    const timeEl = document.getElementById('ibb-time');
+    const shotEl = document.getElementById('ibb-shot');
+    const touchWrap = document.getElementById('inhad-bb-touch');
+    const pauseBtn = document.getElementById('ibb-pause');
+
+    let THREE;
+    try {
+      THREE = await import('https://cdn.jsdelivr.net/npm/three@0.172.0/build/three.module.min.js')
+        .catch(() => import('https://esm.sh/three@0.172.0'));
+    } catch (e) {
+      sub.textContent = 'Could not load Three.js 3D library. Please check your internet connection.';
+      return;
+    }
+
+    // Procedural Web Audio API SFX
+    let actx = null, soundOn = true;
+    const tone = (f0, f1, d, type = 'sine', g = 0.14) => {
+      if (!soundOn) return;
+      if (!actx) { const AC = window.AudioContext || window.webkitAudioContext; if (AC) actx = new AC(); }
+      if (!actx) return;
+      if (actx.state === 'suspended') actx.resume().catch(() => {});
+      const o = actx.createOscillator(), gn = actx.createGain(), t = actx.currentTime;
+      o.type = type;
+      o.frequency.setValueAtTime(f0, t);
+      o.frequency.exponentialRampToValueAtTime(Math.max(20, f1), t + d);
+      gn.gain.setValueAtTime(g, t);
+      gn.gain.exponentialRampToValueAtTime(0.001, t + d);
+      o.connect(gn); gn.connect(actx.destination);
+      o.start(t); o.stop(t + d + 0.02);
+    };
+
+    // Constants
+    const L = 28, W = 15, HL = 14, HW = 7.5, RIM_X = 12.25, RIM_Y = 3.05, BB_X = 12.68, R3 = 6.75, BR = 0.145, G = 13.8;
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color(0x0b0e18);
+    scene.fog = new THREE.FogExp2(0x0b0e18, 0.0135);
+
+    const w0 = mount.clientWidth || 800, h0 = mount.clientHeight || 450;
+    const camera = new THREE.PerspectiveCamera(42, w0 / h0, 0.25, 130);
+    camera.position.set(0, 12.0, 21.6);
+
+    let renderer;
+    try {
+      renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
+    } catch (e) {
+      sub.textContent = 'WebGL is unavailable on this browser or device.';
+      return;
+    }
+    renderer.outputColorSpace = THREE.SRGBColorSpace;
+    renderer.toneMapping = THREE.ACESFilmicToneMapping;
+    renderer.toneMappingExposure = 1.08;
+    renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, window.matchMedia('(pointer: coarse)').matches ? 1.5 : 2));
+    renderer.setSize(w0, h0);
+    renderer.shadowMap.enabled = true;
+    renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+    mount.appendChild(renderer.domElement);
+
+    // Arena 3-point Lighting
+    scene.add(new THREE.HemisphereLight(0xdbeafe, 0x7c4a24, 0.95));
+    const key = new THREE.DirectionalLight(0xfff1dc, 1.5);
+    key.position.set(6, 20, 12); key.castShadow = true;
+    key.shadow.mapSize.set(1024, 1024);
+    key.shadow.camera.left = -18; key.shadow.camera.right = 18;
+    key.shadow.camera.top = 13; key.shadow.camera.bottom = -13;
+    scene.add(key);
+    const fill = new THREE.DirectionalLight(0xbdd7ff, 0.55);
+    fill.position.set(-12, 10, -10);
+    scene.add(fill);
+
+    // Procedural Maple Hardwood Court + Sunburst INHAD GAMES Center Logo
+    const cc = document.createElement('canvas'); cc.width = 1536; cc.height = 822;
+    const cx = cc.getContext('2d'), ppm = cc.width / L;
+    const tx = x => cc.width * 0.5 + x * ppm, ty = z => cc.height * 0.5 + z * ppm;
+    cx.fillStyle = '#d9a462'; cx.fillRect(0, 0, cc.width, cc.height);
+    for (let y = 0; y < cc.height; y += 12) {
+      for (let x = -((y * 3) % 90); x < cc.width; x += 92) {
+        const h = Math.sin(x * 12.3 + y * 7.1) * 43758.5;
+        const s = h - Math.floor(h) - 0.5;
+        cx.fillStyle = 'rgb(' + Math.round(218 + s * 24) + ',' + Math.round(164 + s * 20) + ',' + Math.round(98 + s * 14) + ')';
+        cx.fillRect(x, y, 91, 11);
+      }
+    }
+    [-1, 1].forEach(side => {
+      cx.save(); cx.beginPath();
+      const rx = side * RIM_X, bx = side * HL, ang = Math.asin(6.55 / R3);
+      if (side === -1) { cx.moveTo(tx(bx), ty(-6.55)); cx.arc(tx(rx), ty(0), R3 * ppm, -ang, ang, false); cx.lineTo(tx(bx), ty(6.55)); }
+      else { cx.moveTo(tx(bx), ty(6.55)); cx.arc(tx(rx), ty(0), R3 * ppm, Math.PI - ang, Math.PI + ang, false); cx.lineTo(tx(bx), ty(-6.55)); }
+      cx.closePath(); cx.fillStyle = 'rgba(253,240,214,0.52)'; cx.fill();
+      cx.strokeStyle = '#18181b'; cx.lineWidth = 4; cx.stroke(); cx.restore();
+
+      const kx = side === -1 ? tx(-HL) : tx(HL - 5.8);
+      cx.fillStyle = '#e56f20'; cx.fillRect(kx, ty(-2.45), 5.8 * ppm, 4.9 * ppm);
+      cx.strokeStyle = '#18181b'; cx.lineWidth = 4; cx.strokeRect(kx, ty(-2.45), 5.8 * ppm, 4.9 * ppm);
+      cx.beginPath(); cx.arc(tx(side * (HL - 5.8)), ty(0), 1.8 * ppm, 0, Math.PI * 2); cx.stroke();
+    });
+    // Sunburst rays
+    cx.save(); cx.translate(cc.width / 2, cc.height / 2);
+    for (let i = 0; i < 12; i++) {
+      cx.save(); cx.rotate((i / 12) * Math.PI * 2);
+      const rg = cx.createLinearGradient(0, 0, 230, 0);
+      rg.addColorStop(0, '#ea580c'); rg.addColorStop(1, 'rgba(245,158,11,0)');
+      cx.fillStyle = rg;
+      cx.beginPath(); cx.moveTo(20, -14); cx.lineTo(230, 0); cx.lineTo(20, 14); cx.closePath(); cx.fill();
+      cx.restore();
+    }
+    cx.restore();
+
+    cx.strokeStyle = '#18181b'; cx.lineWidth = 5;
+    cx.beginPath(); cx.moveTo(cc.width / 2, 0); cx.lineTo(cc.width / 2, cc.height); cx.stroke();
+    cx.beginPath(); cx.arc(cc.width / 2, cc.height / 2, 1.8 * ppm, 0, Math.PI * 2);
+    cx.fillStyle = '#ea580c'; cx.fill(); cx.lineWidth = 8; cx.strokeStyle = '#0f172a'; cx.stroke();
+    cx.fillStyle = '#0f172a'; cx.fillRect(cc.width / 2 - 116, cc.height / 2 - 28, 232, 56);
+    cx.strokeStyle = '#fff'; cx.lineWidth = 2.5; cx.strokeRect(cc.width / 2 - 116, cc.height / 2 - 28, 232, 56);
+    cx.fillStyle = '#fff'; cx.font = '800 32px sans-serif'; cx.textAlign = 'center'; cx.textBaseline = 'middle';
+    cx.fillText('INHAD GAMES', cc.width / 2, cc.height / 2);
+
+    const courtTex = new THREE.CanvasTexture(cc); courtTex.colorSpace = THREE.SRGBColorSpace;
+    const court = new THREE.Mesh(new THREE.PlaneGeometry(L, W), new THREE.MeshStandardMaterial({ map: courtTex, roughness: 0.44 }));
+    court.rotation.x = -Math.PI / 2; court.receiveShadow = true; scene.add(court);
+
+    const apron = new THREE.Mesh(new THREE.BoxGeometry(34, 0.22, 20), new THREE.MeshStandardMaterial({ color: 0x1a1c38, roughness: 0.6 }));
+    apron.position.y = -0.12; scene.add(apron);
+
+    // Cyan-blue LED scorer boards
+    const lc = document.createElement('canvas'); lc.width = 512; lc.height = 64;
+    const lx = lc.getContext('2d'); lx.fillStyle = '#0284c7'; lx.fillRect(0, 0, 512, 64);
+    lx.fillStyle = '#fff'; lx.font = '800 26px sans-serif'; lx.textAlign = 'center'; lx.textBaseline = 'middle';
+    lx.fillText('INHAD GAMES  ·  FAST. SMOOTH. 3D.', 256, 33);
+    const ledTex = new THREE.CanvasTexture(lc); ledTex.colorSpace = THREE.SRGBColorSpace;
+    const ledBoard = new THREE.Mesh(new THREE.PlaneGeometry(18, 0.8), new THREE.MeshStandardMaterial({ map: ledTex, emissive: 0x0284c7, emissiveMap: ledTex, emissiveIntensity: 0.72 }));
+    ledBoard.position.set(0, 0.45, -HW - 1.5); scene.add(ledBoard);
+
+    // Stadium stands + instanced crowd spectators
+    const crowdGeo = new THREE.BoxGeometry(0.4, 0.68, 0.28);
+    const seats = [];
+    for (let r = 0; r < 5; r++) {
+      const tier = new THREE.Mesh(new THREE.BoxGeometry(36, 0.7, 1.15), new THREE.MeshStandardMaterial({ color: 0x161a2e }));
+      tier.position.set(0, 0.35 + r * 0.7, -HW - 3.2 - r * 1.15); scene.add(tier);
+      for (let sx = -16; sx <= 16; sx += 0.95) {
+        if (Math.random() > 0.12) seats.push([sx, 1.0 + r * 0.7, -HW - 3.2 - r * 1.15]);
+      }
+    }
+    const crowdPalette = [0x166534, 0xf1f5f9, 0x334155, 0xc2410c, 0x0369a1, 0x64748b, 0xca8a04];
+    const crowd = new THREE.InstancedMesh(crowdGeo, new THREE.MeshStandardMaterial({ roughness: 0.8 }), seats.length);
+    const dm = new THREE.Object3D(), ct = new THREE.Color();
+    seats.forEach((s, i) => {
+      dm.position.set(s[0], s[1], s[2]); dm.updateMatrix(); crowd.setMatrixAt(i, dm.matrix);
+      ct.setHex(crowdPalette[i % crowdPalette.length]); crowd.setColorAt(i, ct);
+    });
+    crowd.instanceMatrix.needsUpdate = true;
+    if (crowd.instanceColor) crowd.instanceColor.needsUpdate = true;
+    scene.add(crowd);
+
+    // Hoops with nets
+    const netMeshes = [];
+    const buildHoop = side => {
+      const g = new THREE.Group();
+      const post = new THREE.Mesh(new THREE.BoxGeometry(0.35, 3.6, 0.35), new THREE.MeshStandardMaterial({ color: 0x1e293b, metalness: 0.7, roughness: 0.3 }));
+      post.position.set(side * (HL + 1.1), 1.8, 0); g.add(post);
+      const boom = new THREE.Mesh(new THREE.BoxGeometry(2.6, 0.22, 0.22), new THREE.MeshStandardMaterial({ color: 0x1e293b, metalness: 0.7 }));
+      boom.position.set(side * (HL + 0.1), 3.35, 0); g.add(boom);
+      const bb = new THREE.Mesh(new THREE.PlaneGeometry(1.84, 1.08), new THREE.MeshStandardMaterial({ color: 0xe2e8f0, transparent: true, opacity: 0.55, side: THREE.DoubleSide, depthWrite: false }));
+      bb.position.set(side * BB_X, 3.34, 0); bb.rotation.y = side === -1 ? Math.PI / 2 : -Math.PI / 2; g.add(bb);
+      const rim = new THREE.Mesh(new THREE.TorusGeometry(0.255, 0.022, 8, 24), new THREE.MeshStandardMaterial({ color: 0xea580c }));
+      rim.rotation.x = Math.PI / 2; rim.position.set(side * RIM_X, RIM_Y, 0); g.add(rim);
+      const net = new THREE.Mesh(new THREE.CylinderGeometry(0.24, 0.14, 0.44, 10, 3, true), new THREE.MeshStandardMaterial({ color: 0xffffff, wireframe: true, side: THREE.DoubleSide }));
+      net.position.set(side * RIM_X, RIM_Y - 0.22, 0); g.add(net);
+      netMeshes.push(net);
+      scene.add(g);
+    };
+    buildHoop(-1); buildHoop(1);
+
+    // Referee for tip-off
+    const refGroup = new THREE.Group();
+    const rt = new THREE.Mesh(new THREE.CylinderGeometry(0.18, 0.16, 0.54, 10), new THREE.MeshStandardMaterial({ color: 0x94a3b8 }));
+    rt.position.y = 1.15; refGroup.add(rt);
+    const rh = new THREE.Mesh(new THREE.SphereGeometry(0.125, 10, 10), new THREE.MeshStandardMaterial({ color: 0xc48f68 }));
+    rh.position.y = 1.56; refGroup.add(rh);
+    const rl2 = new THREE.Mesh(new THREE.BoxGeometry(0.26, 0.88, 0.18), new THREE.MeshStandardMaterial({ color: 0x0f172a }));
+    rl2.position.y = 0.44; refGroup.add(rl2);
+    refGroup.position.set(0, 0, 1.35);
+    scene.add(refGroup);
+
+    // Players (5 Green vs 5 White)
+    const mkPlayer = (team, name, num, slot, hs) => {
+      const root2 = new THREE.Group(), body = new THREE.Group(); root2.add(body);
+      const jc = team === 'green' ? 0x0f6a3c : 0xf4f4f1;
+      const jm = new THREE.MeshStandardMaterial({ color: jc, roughness: 0.72 });
+      const sm = new THREE.MeshStandardMaterial({ color: ['#c68e65', '#8d5634', '#d8a279', '#6b3f24', '#aa7248'][slot], roughness: 0.65 });
+      const torso = new THREE.Mesh(new THREE.CylinderGeometry(0.21, 0.17, 0.56, 10), jm); torso.position.y = 1.18 * hs; torso.castShadow = true; body.add(torso);
+      const shorts = new THREE.Mesh(new THREE.CylinderGeometry(0.18, 0.19, 0.22, 10), jm); shorts.position.y = 0.86 * hs; body.add(shorts);
+      const head = new THREE.Mesh(new THREE.SphereGeometry(0.135, 10, 10), sm); head.position.y = 1.62 * hs; head.castShadow = true; body.add(head);
+      const la = new THREE.Mesh(new THREE.CapsuleGeometry(0.048, 0.44, 4, 6), sm); la.position.set(-0.25, 1.18 * hs, 0); body.add(la); la.geometry.translate(0, -0.22, 0); la.position.y = 1.4 * hs;
+      const ra = new THREE.Mesh(new THREE.CapsuleGeometry(0.048, 0.44, 4, 6), sm); ra.position.set(0.25, 1.18 * hs, 0); body.add(ra); ra.geometry.translate(0, -0.22, 0); ra.position.y = 1.4 * hs;
+      const ll = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.05, 0.74 * hs, 8), sm); ll.position.set(-0.1, 0.38 * hs, 0); body.add(ll); ll.geometry.translate(0, -0.37 * hs, 0); ll.position.y = 0.75 * hs;
+      const rl = new THREE.Mesh(new THREE.CylinderGeometry(0.06, 0.05, 0.74 * hs, 8), sm); rl.position.set(0.1, 0.38 * hs, 0); body.add(rl); rl.geometry.translate(0, -0.37 * hs, 0); rl.position.y = 0.75 * hs;
+      const ring = new THREE.Mesh(new THREE.RingGeometry(0.42, 0.52, 24), new THREE.MeshBasicMaterial({ color: 0x38bdf8, side: THREE.DoubleSide }));
+      ring.rotation.x = -Math.PI / 2; ring.position.y = 0.025; ring.visible = false; root2.add(ring);
+      scene.add(root2);
+      return { team, name, num, slot, root: root2, body, la, ra, ll, rl, ring, pos: new THREE.Vector3(), vel: new THREE.Vector3(), y: 0, vy: 0, facing: team === 'green' ? Math.PI / 2 : -Math.PI / 2, aiT: 0.8, cd: 0, anim: 0, burstT: 0 };
+    };
+    const players = [
+      mkPlayer('green', 'KARIM', '7', 0, 0.98), mkPlayer('green', 'MALIK', '11', 1, 1.02),
+      mkPlayer('green', 'OMAR', '23', 2, 1.05), mkPlayer('green', 'DARIUS', '34', 3, 1.09), mkPlayer('green', 'YOUSSEF', '44', 4, 1.14),
+      mkPlayer('white', 'DEVON', '1', 0, 0.98), mkPlayer('white', 'LUCAS', '4', 1, 1.02),
+      mkPlayer('white', 'TARIQ', '15', 2, 1.05), mkPlayer('white', 'MASON', '32', 3, 1.09), mkPlayer('white', 'ANDRE', '50', 4, 1.14)
+    ];
+    let ctrl = players[0];
+
+    const ballMesh = new THREE.Mesh(new THREE.SphereGeometry(BR, 20, 16), new THREE.MeshStandardMaterial({ color: 0xe0671a, roughness: 0.55 }));
+    ballMesh.castShadow = true; scene.add(ballMesh);
+    const ball = { from: new THREE.Vector3(), t: 0, ft: 1, make: false, pos: new THREE.Vector3(0, 1.35, 0), vel: new THREE.Vector3(), owner: null, mode: 'jump', target: null, side: 1, is3: false, team: 'green', scored: false, lock: 0, phase: 0 };
+
+    // State
+    let phase = 'menu', mode = 'quick', scGreen = 0, scWhite = 0, matchT = 150, shotT = 24, pauseT = 0, bannerT = 0;
+    let tipT = 0, tipDone = false, zoom = 0.35, netWave = 0;
+    let charging = false, charge = 0, prevSp = false, touchShoot = false, touchSprint = false, jx = 0, jy = 0;
+    const keys = new Set();
+    const showBan = txt => { bannerEl.textContent = txt; bannerEl.style.display = 'block'; bannerT = 1.5; };
+
+    const placeJumpBall = () => {
+      const gx = [-1.45, -1.45, -4.8, -10.5, -0.92], gz = [2.2, -2.4, -0.4, -0.8, 0];
+      players.forEach(p => {
+        p.root.visible = !(mode === 'practice' && p.team === 'white');
+        const d = p.team === 'green' ? 1 : -1;
+        p.pos.set(gx[p.slot] * d, 0, gz[p.slot]); p.vel.set(0, 0, 0); p.y = 0; p.vy = 0;
+        p.facing = d > 0 ? Math.PI / 2 : -Math.PI / 2;
+      });
+      refGroup.visible = mode === 'quick';
+      ball.owner = mode === 'practice' ? players[0] : null;
+      ball.mode = mode === 'practice' ? 'held' : 'jump';
+      ball.pos.set(0, 1.35, 0); ball.vel.set(0, 0, 0);
+      ball.team = 'green'; ctrl = players[mode === 'practice' ? 0 : 4]; shotT = 24;
+    };
+    const give = p => {
+      if (ball.team !== p.team || ball.mode === 'loose') shotT = 24;
+      ball.owner = p; ball.mode = 'held'; ball.team = p.team; p.aiT = 1.1;
+      if (p.team === 'green') ctrl = p;
+    };
+    const resetInbound = team => {
+      if (mode === 'practice') team = 'green';
+      refGroup.visible = false; charging = false;
+      const dir = team === 'green' ? 1 : -1;
+      players.forEach(p => {
+        p.root.visible = !(mode === 'practice' && p.team === 'white');
+        if (p.team === team) p.pos.set(-dir * (6 - p.slot * 0.9), 0, (p.slot - 2) * 1.9);
+        else p.pos.set(dir * (5.2 + p.slot * 1.1), 0, (p.slot - 2) * 2.1);
+        p.vel.set(0, 0, 0); p.y = 0; p.vy = 0; p.burstT = 0;
+      });
+      ctrl = players[0]; ball.mode = 'loose';
+      give(players.find(p => p.team === team && p.slot === 0));
+      shotT = 24;
+    };
+    const finish = () => {
+      phase = 'finished'; charging = false; clearInput();
+      sub.textContent = (scGreen > scWhite ? 'VICTORY! ' : scWhite > scGreen ? 'DEFEAT. ' : 'DRAW! ') + 'Green ' + scGreen + ' - ' + scWhite + ' White';
+      showMenu(false);
+    };
+    const showMenu = paused => {
+      overlay.style.display = 'flex'; btns.style.display = 'flex';
+      resumeBtn.style.display = paused ? '' : 'none';
+      root.classList.remove('live');
+    };
+    const startGame = m => {
+      mode = m; scGreen = 0; scWhite = 0; matchT = 150; shotT = 24; netWave = 0;
+      clearInput(); players.forEach(p => { p.burstT = 0; p.cd = 0; });
+      overlay.style.display = 'none'; pauseBtn.textContent = 'Pause';
+      root.classList.add('live');
+      placeJumpBall();
+      if (m === 'practice') { phase = 'playing'; showBan('PRACTICE MODE'); }
+      else { phase = 'jump_ball'; tipT = 0; tipDone = false; showBan(isTouch() ? 'TAP SHOOT AT THE TOP!' : 'PRESS SPACE AT THE TOP!'); }
+      root.focus({ preventScroll: true }); tone(640, 980, 0.18, 'triangle', 0.12);
+    };
+    const score = (team, is3, isDunk) => {
+      const pts = is3 ? 3 : 2;
+      if (team === 'green') scGreen += pts; else scWhite += pts;
+      netWave = isDunk ? 1.5 : 1.0;
+      tone(isDunk ? 140 : 1200, isDunk ? 42 : 480, 0.25, 'sawtooth', 0.09);
+      showBan((team === 'green' ? 'GREEN ' : 'WHITE ') + (isDunk ? 'DUNK +2!' : is3 ? '3-POINTER +3!' : 'BASKET +2!'));
+      phase = 'score_pause'; pauseT = 1.25;
+    };
+    const shoot = (p, c) => {
+      const side = p.team === 'green' ? 1 : -1, rx = side * RIM_X;
+      const d = Math.hypot(p.pos.x - rx, p.pos.z);
+      ball.owner = null; ball.side = side; ball.team = p.team; charging = false;
+      if (d < 2.4) {
+        p.pos.set(side * (RIM_X - 0.5), 0, 0); p.y = 1.35; p.vy = -2.2;
+        ball.mode = 'loose'; ball.pos.set(rx, RIM_Y - 0.1, 0); ball.vel.set(0, -6, 0);
+        score(p.team, false, true);
+        return;
+      }
+      // Real three-point line: arc, plus straight corners
+      ball.is3 = d >= R3 || Math.abs(p.pos.z) >= 6.55;
+      const near = Math.min(...players.filter(o => o.root.visible && o.team !== p.team).map(o => o.pos.distanceTo(p.pos)), 99);
+      let chance = Math.abs(c - 0.62) < 0.18 ? (ball.is3 ? 0.55 : 0.75) : (ball.is3 ? 0.2 : 0.4);
+      if (near < 1.5) chance -= 0.18;
+      if (d > 9) chance *= 0.25;
+      ball.make = Math.random() < chance;
+      const a = Math.random() * Math.PI * 2, off = ball.make ? 0 : 0.36 + Math.random() * 0.15;
+      const ft = Math.max(0.55, Math.min(1.25, 0.56 + d * 0.065));
+      ball.mode = 'shot'; ball.t = 0; ball.ft = ft;
+      ball.from.set(p.pos.x, 2.1, p.pos.z); ball.pos.copy(ball.from);
+      ball.vel.set((rx + Math.cos(a) * off - p.pos.x) / ft, (RIM_Y - 2.1 + 0.5 * G * ft * ft) / ft, (Math.sin(a) * off - p.pos.z) / ft);
+      p.vy = 5.1; tone(320, 180, 0.1, 'sine', 0.09);
+    };
+    const pass = (from, to) => {
+      ball.owner = null; ball.mode = 'pass'; ball.target = to; ball.team = from.team; charging = false;
+      ball.pos.set(from.pos.x, 1.4, from.pos.z);
+      if (to.team === 'green') ctrl = to;
+      tone(520, 260, 0.06, 'triangle', 0.07);
+    };
+    const tip = team => {
+      tipDone = true; refGroup.visible = false; phase = 'playing';
+      pass(players[team === 'green' ? 4 : 9], players[team === 'green' ? 0 : 5]);
+      showBan(team === 'green' ? 'GREEN WINS THE TIP!' : 'WHITE WINS THE TIP');
+    };
+    const jumpTip = () => { if (phase === 'jump_ball' && !tipDone && tipT > 0.35 && tipT < 0.8) tip('green'); };
+    // Pass to the teammate you are facing
+    const passCtrl = () => {
+      if (phase !== 'playing' || ball.owner !== ctrl) return;
+      const aim = m => Math.cos(Math.atan2(m.pos.x - ctrl.pos.x, m.pos.z - ctrl.pos.z) - ctrl.facing);
+      const mates = players.filter(m => m.team === 'green' && m !== ctrl).sort((a, b) => aim(b) - aim(a));
+      pass(ctrl, mates[0]);
+    };
+    const switchCtrl = () => {
+      if (phase !== 'playing' || ball.owner === ctrl) return;
+      ctrl = players.filter(m => m.team === 'green' && m !== ctrl).sort((a, b) => a.pos.distanceTo(ball.pos) - b.pos.distanceTo(ball.pos))[0];
+      charging = false;
+    };
+    const defend = () => {
+      if (phase !== 'playing' || ctrl.y > 0 || ctrl.cd > 0 || ball.owner === ctrl) return;
+      ctrl.cd = 0.6;
+      if (ball.owner && ball.owner.team === 'white' && ctrl.pos.distanceTo(ball.owner.pos) < 1.65) {
+        if (Math.random() < 0.45) { give(ctrl); showBan('STEAL!'); tone(900, 1200, 0.12); }
+      } else ctrl.vy = 5.5;
+    };
+    const triggerCrossover = () => {
+      if (phase !== 'playing' || ctrl.burstT > 0 || ctrl.cd > 0) return;
+      ctrl.burstT = 0.22; ctrl.cd = 0.8;
+      ctrl.vel.set(Math.sin(ctrl.facing) * 9.0, 0, Math.cos(ctrl.facing) * 9.0);
+      tone(980, 620, 0.08, 'sine', 0.06);
+    };
+    const pauseGame = () => {
+      if (!['playing', 'jump_ball', 'score_pause'].includes(phase)) return;
+      resumePhase = phase; phase = 'paused'; clearInput(); pauseBtn.textContent = 'Resume';
+      sub.textContent = 'Game paused'; showMenu(true);
+    };
+    const resumeGame = () => {
+      if (phase !== 'paused') return;
+      phase = resumePhase; pauseBtn.textContent = 'Pause'; overlay.style.display = 'none';
+      root.classList.add('live'); root.focus({ preventScroll: true });
+    };
+
+    // Controls
+    const resumeBtn = document.getElementById('ibb-resume');
+    const joy = document.getElementById('inhad-bb-joy'), knob = document.getElementById('inhad-bb-knob');
+    let jid = null, resumePhase = 'playing';
+    const isTouch = () => root.classList.contains('touch');
+    if (window.matchMedia('(pointer: coarse)').matches) root.classList.add('touch');
+    root.addEventListener('pointerdown', e => { if (e.pointerType === 'touch') root.classList.add('touch'); });
+    const endJoy = () => { jid = null; jx = 0; jy = 0; knob.style.transform = ''; };
+    const clearInput = () => { keys.clear(); charging = false; prevSp = false; touchShoot = false; touchSprint = false; endJoy(); };
+
+    // Keys work only while the game has focus, so the rest of the blog stays usable
+    root.addEventListener('keydown', e => {
+      if (['ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight', 'Space'].includes(e.code)) e.preventDefault();
+      keys.add(e.code);
+      if (e.repeat) return;
+      if (e.code === 'Space') jumpTip();
+      else if (e.code === 'KeyX') passCtrl();
+      else if (e.code === 'KeyV') switchCtrl();
+      else if (e.code === 'KeyE') defend();
+      else if (e.code === 'ShiftLeft' || e.code === 'ShiftRight') triggerCrossover();
+      else if (e.code === 'KeyP' || e.code === 'Escape') (phase === 'paused' ? resumeGame : pauseGame)();
+    });
+    window.addEventListener('keyup', e => keys.delete(e.code));
+    window.addEventListener('blur', clearInput);
+    document.addEventListener('visibilitychange', () => { if (document.hidden) pauseGame(); });
+
+    const click = (id, fn) => { document.getElementById(id).onclick = e => { fn(e); if (phase !== 'menu') root.focus({ preventScroll: true }); }; };
+    click('ibb-start-quick', () => startGame('quick'));
+    click('ibb-start-practice', () => startGame('practice'));
+    click('ibb-resume', resumeGame);
+    click('ibb-pause', () => (phase === 'paused' ? resumeGame : pauseGame)());
+    click('ibb-restart', () => startGame(mode));
+    click('ibb-sound', e => { soundOn = !soundOn; e.target.textContent = soundOn ? 'Sound On' : 'Muted'; });
+    click('ibb-zoom-in', () => { zoom = Math.min(1, zoom + 0.18); });
+    click('ibb-zoom-out', () => { zoom = Math.max(0, zoom - 0.18); });
+    click('ibb-fs', () => {
+      if (document.fullscreenElement) document.exitFullscreen();
+      else if (root.classList.contains('pseudo-fs')) root.classList.remove('pseudo-fs');
+      else if (root.requestFullscreen) root.requestFullscreen().catch(() => root.classList.add('pseudo-fs'));
+      else root.classList.add('pseudo-fs'); // iPhone
+    });
+
+    // Touch: pointer events, so buttons respond while the joystick is held
+    const moveJoy = e => {
+      if (e.pointerId !== jid) return;
+      const r = joy.getBoundingClientRect(), dx = e.clientX - r.left - r.width / 2, dy = e.clientY - r.top - r.height / 2;
+      const m = Math.hypot(dx, dy) || 1, cl = Math.min(34, m);
+      jx = (dx / m) * (cl / 34); jy = (dy / m) * (cl / 34);
+      knob.style.transform = 'translate(' + (jx * 34) + 'px,' + (jy * 34) + 'px)';
+    };
+    joy.addEventListener('pointerdown', e => { e.preventDefault(); jid = e.pointerId; joy.setPointerCapture(jid); moveJoy(e); });
+    joy.addEventListener('pointermove', moveJoy);
+    ['pointerup', 'pointercancel', 'lostpointercapture'].forEach(n => joy.addEventListener(n, e => { if (e.pointerId === jid) endJoy(); }));
+    const press = (id, down, up) => {
+      const b = document.getElementById(id);
+      b.addEventListener('pointerdown', e => { e.preventDefault(); down(); });
+      if (up) ['pointerup', 'pointercancel', 'lostpointercapture'].forEach(n => b.addEventListener(n, up));
+    };
+    press('ibb-t-shoot', () => { touchShoot = true; jumpTip(); }, () => { touchShoot = false; });
+    press('ibb-t-sp', () => { touchSprint = true; }, () => { touchSprint = false; });
+    press('ibb-t-pass', passCtrl); press('ibb-t-sw', switchCtrl); press('ibb-t-def', defend); press('ibb-t-cross', triggerCrossover);
+    root.addEventListener('contextmenu', e => e.preventDefault());
+
+    // Resize with the container; widen the view on tall screens
+    let camK = 1, onScreen = true;
+    const resize = () => {
+      const w = mount.clientWidth || 800, h = mount.clientHeight || 450;
+      root.classList.toggle('narrow', w < 880);
+      camK = Math.max(1, Math.sqrt(1.5 * h / w));
+      camera.aspect = w / h; camera.updateProjectionMatrix(); renderer.setSize(w, h);
+    };
+    if (window.ResizeObserver) new ResizeObserver(resize).observe(root); else window.addEventListener('resize', resize);
+    resize();
+    // Save battery and pause when scrolled out of view
+    if (window.IntersectionObserver) new IntersectionObserver(en => { onScreen = en[0].isIntersecting; if (!onScreen) pauseGame(); }).observe(root);
+
+    // Main loop
+    placeJumpBall();
+    let last = performance.now();
+    const tick = () => {
+      requestAnimationFrame(tick);
+      if (!onScreen) { last = performance.now(); return; }
+      const now = performance.now(), dt = Math.min(0.05, (now - last) / 1000); last = now;
+      if (phase === 'paused') { renderer.render(scene, camera); return; }
+      if (bannerT > 0) { bannerT -= dt; if (bannerT <= 0) bannerEl.style.display = 'none'; }
+      if (netWave > 0.01) {
+        netWave *= Math.pow(0.08, dt);
+        netMeshes.forEach(nm => { nm.scale.set(1 + netWave * 0.25, 1, 1 + netWave * 0.25); });
+      }
+
+      if (phase === 'jump_ball') {
+        tipT += dt;
+        ball.pos.y = 1.35 + Math.sin(Math.min(1, tipT / 1.1) * Math.PI) * 2.9;
+        if (tipT > 1.05 && !tipDone) tip(Math.random() < 0.5 ? 'green' : 'white');
+      } else if (phase === 'playing') {
+        if (mode === 'quick') {
+          matchT = Math.max(0, matchT - dt);
+          // Let a shot already in the air finish (buzzer beater)
+          if (matchT <= 0 && ball.mode !== 'shot') finish();
+          else if (ball.mode !== 'shot') {
+            shotT = Math.max(0, shotT - dt);
+            if (shotT <= 0) { resetInbound(ball.team === 'green' ? 'white' : 'green'); showBan('SHOT CLOCK'); }
+          }
+        }
+        if (phase === 'playing') {
+        const sp = keys.has('Space') || touchShoot;
+        if (ball.owner === ctrl) {
+          if (sp && !prevSp && matchT > 0) { charging = true; charge = 0.1; }
+          if (charging && sp) { charge = Math.min(1, charge + dt * 1.15); if (charge >= 1) { shoot(ctrl, 1); charging = false; } }
+          if (charging && !sp) { shoot(ctrl, charge); charging = false; }
+        } else charging = false;
+        prevSp = sp;
+
+        // Players & AI
+        players.forEach(p => {
+          if (!p.root.visible) return;
+          p.cd = Math.max(0, p.cd - dt);
+          let moved = 0;
+          if (p === ctrl) {
+            if (p.burstT > 0) {
+              p.burstT -= dt;
+              p.pos.x += p.vel.x * dt; p.pos.z += p.vel.z * dt; moved = 8;
+            } else {
+              let mx = jx + (keys.has('KeyD') || keys.has('ArrowRight') ? 1 : 0) - (keys.has('KeyA') || keys.has('ArrowLeft') ? 1 : 0);
+              let mz = jy + (keys.has('KeyS') || keys.has('ArrowDown') ? 1 : 0) - (keys.has('KeyW') || keys.has('ArrowUp') ? 1 : 0);
+              const ml = Math.hypot(mx, mz); if (ml > 1) { mx /= ml; mz /= ml; }
+              const spd = (keys.has('KeyC') || touchSprint) ? 6.9 : 5.0;
+              p.pos.x += mx * spd * dt; p.pos.z += mz * spd * dt;
+              if (ml > 0.1) { p.facing = Math.atan2(mx, mz); moved = ml * spd; }
+            }
+          } else {
+            let tx2 = p.pos.x, tz2 = p.pos.z;
+            if (ball.owner === p) {
+              const dir = p.team === 'green' ? 1 : -1;
+              tx2 = dir * 7.5; tz2 = Math.sin(now * 0.002 + p.slot) * 2.2;
+              p.aiT -= dt; if (p.aiT <= 0 && Math.hypot(p.pos.x - dir * RIM_X, p.pos.z) < 7.5) { shoot(p, 0.58 + (Math.random() - 0.5) * 0.22); }
+            } else if (ball.mode === 'loose') {
+              tx2 = ball.pos.x; tz2 = ball.pos.z;
+            } else if (ball.team === p.team) {
+              const d = p.team === 'green' ? 1 : -1; tx2 = d * (5.5 + p.slot * 1.2); tz2 = (p.slot - 2) * 2.6;
+            } else {
+              const opp = players.find(o => o.team !== p.team && o.slot === p.slot);
+              if (opp) { const d = p.team === 'green' ? -1 : 1; tx2 = opp.pos.x * 0.75 + d * RIM_X * 0.25; tz2 = opp.pos.z * 0.8; }
+            }
+            const dx = tx2 - p.pos.x, dz = tz2 - p.pos.z, d = Math.hypot(dx, dz);
+            if (d > 0.25) { p.pos.x += (dx / d) * 4.2 * dt; p.pos.z += (dz / d) * 4.2 * dt; p.facing = Math.atan2(dx, dz); moved = 4.2; }
+          }
+          if (p !== ctrl && p.y === 0 && ball.mode === 'shot' && ball.t < 0.1 && p.team !== ball.team && Math.hypot(p.pos.x - ball.from.x, p.pos.z - ball.from.z) < 1.4 && Math.random() < dt * 4) p.vy = 5;
+          p.pos.x = Math.max(-HL + 0.6, Math.min(HL - 0.6, p.pos.x));
+          p.pos.z = Math.max(-HW + 0.6, Math.min(HW - 0.6, p.pos.z));
+          if (p.y > 0 || p.vy !== 0) { p.vy -= G * dt; p.y += p.vy * dt; if (p.y < 0) { p.y = 0; p.vy = 0; } }
+          p.anim += moved > 0.2 ? dt * moved * 2.1 : 0;
+          const sw = moved > 0.2 ? Math.sin(p.anim) * 0.45 : 0;
+          p.ll.rotation.x = sw; p.rl.rotation.x = -sw;
+          p.la.rotation.x = -sw * 0.7; p.ra.rotation.x = ball.owner === p ? -0.6 + Math.sin(now * 0.01) * 0.2 : sw * 0.7;
+        });
+
+        // Ball update
+        if (phase !== 'playing') { /* a shot or violation ended play this frame */ }
+        else if (ball.mode === 'held' && ball.owner) {
+          ball.phase += dt * 9;
+          ball.pos.set(ball.owner.pos.x + Math.sin(ball.owner.facing) * 0.42, BR + Math.abs(Math.sin(ball.phase)) * 0.95 + ball.owner.y, ball.owner.pos.z + Math.cos(ball.owner.facing) * 0.42);
+        } else if (ball.mode === 'pass') {
+          const d = ball.target.pos.clone().setY(1.3).sub(ball.pos);
+          if (d.length() < 0.8) give(ball.target);
+          else ball.pos.add(d.normalize().multiplyScalar(15 * dt));
+        } else if (ball.mode === 'shot') {
+          // Exact arc: same result at any frame rate
+          const t = ball.t = Math.min(ball.ft, ball.t + dt);
+          ball.pos.copy(ball.from).addScaledVector(ball.vel, t); ball.pos.y -= 0.5 * G * t * t;
+          const blocker = t < 0.25 && players.find(o => o.root.visible && o.team !== ball.team && o.y > 0.35 && Math.hypot(o.pos.x - ball.pos.x, o.pos.z - ball.pos.z) < 1.2);
+          if (blocker) { ball.mode = 'loose'; ball.vel.set(-ball.side * 3, 2, (Math.random() - 0.5) * 3); showBan('BLOCKED!'); }
+          else if (t >= ball.ft) {
+            ball.vel.y -= G * t;
+            if (ball.make) { ball.mode = 'loose'; ball.vel.set(0, -3, 0); score(ball.team, ball.is3, false); }
+            else { ball.mode = 'loose'; ball.vel.x *= -0.4; ball.vel.z *= 0.4; ball.vel.y = 2.8; shotT = 24; tone(260, 180, 0.12, 'triangle', 0.1); }
+          }
+        } else {
+          ball.vel.y -= G * dt; ball.pos.addScaledVector(ball.vel, dt);
+          if (ball.pos.y <= BR) {
+            ball.pos.y = BR; ball.vel.y = ball.vel.y < -0.8 ? -ball.vel.y * 0.7 : 0;
+            const f = Math.pow(0.3, dt); ball.vel.x *= f; ball.vel.z *= f;
+          }
+          const free = o => Math.hypot(o.pos.x - ball.pos.x, o.pos.z - ball.pos.z);
+          const picker = ball.pos.y < 2.1 && players.filter(o => o.root.visible && free(o) < 1.08).sort((a, b) => free(a) - free(b))[0];
+          if (picker) { give(picker); shotT = 24; }
+          else if (Math.abs(ball.pos.x) > HL || Math.abs(ball.pos.z) > HW) { resetInbound(ball.team === 'green' ? 'white' : 'green'); showBan('OUT OF BOUNDS'); }
+        }
+        }
+      } else if (phase === 'score_pause') {
+        pauseT -= dt;
+        ball.vel.y -= G * dt; ball.pos.addScaledVector(ball.vel, dt); if (ball.pos.y < BR) ball.pos.y = BR;
+        players.forEach(p => { if (p.y > 0 || p.vy !== 0) { p.vy -= G * dt; p.y = Math.max(0, p.y + p.vy * dt); if (!p.y) p.vy = 0; } });
+        if (pauseT <= 0) { resetInbound(ball.team === 'green' ? 'white' : 'green'); phase = 'playing'; }
+      }
+
+      // Sync visuals
+      players.forEach(p => { p.root.position.set(p.pos.x, 0, p.pos.z); p.body.position.y = p.y; p.body.rotation.y = p.facing; p.ring.visible = (p === ctrl && phase === 'playing'); });
+      ballMesh.position.copy(ball.pos);
+
+      // Broadcast camera tracking
+      const fx = phase === 'menu' ? Math.sin(now * 0.0003) * 1.2 : Math.max(-7.5, Math.min(7.5, ball.pos.x * 0.68));
+      const cz = (24 - zoom * 6.5) * camK;
+      const cy = (13.0 - zoom * 3.0) * camK;
+      camera.position.x += (fx - camera.position.x) * Math.min(1, dt * 4);
+      camera.position.y += (cy - camera.position.y) * Math.min(1, dt * 4);
+      camera.position.z += (cz - camera.position.z) * Math.min(1, dt * 4);
+      camera.lookAt(fx, 0.9, -0.4);
+
+      // Shot meter projection
+      if (charging && phase === 'playing') {
+        const v = ctrl.pos.clone().setY(2.35).project(camera);
+        meterEl.style.display = 'block';
+        meterEl.style.left = ((v.x + 1) * 50) + '%';
+        meterEl.style.top = ((1 - v.y) * 50) + '%';
+        meterSweet.style.bottom = '44%'; meterSweet.style.height = '36%';
+        meterFill.style.height = (charge * 100) + '%';
+      } else meterEl.style.display = 'none';
+
+      // Scoreboard text
+      scG.textContent = scGreen; scW.textContent = scWhite;
+      const m = Math.floor(matchT / 60), s = Math.floor(matchT % 60);
+      timeEl.textContent = mode === 'practice' ? 'FREE' : m + ':' + String(s).padStart(2, '0');
+      shotEl.textContent = mode === 'practice' ? 'PRACTICE' : 'SHOT ' + Math.ceil(shotT);
+
+      renderer.render(scene, camera);
+    };
+
+    sub.textContent = '5v5 Indoor Arena · Broadcast Camera · PC & Mobile Controls';
+    btns.style.display = 'flex';
+    tick();
+  })();
+  </script>
+</div>
+<!--End INHAD BASKETBALL 3D--></div>
